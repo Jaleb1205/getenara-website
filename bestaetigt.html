@@ -55,7 +55,7 @@
       <h1>Deine E-Mail ist bestätigt.</h1>
       <p>Schön, dass du da bist. Dein Konto ist jetzt startklar.</p>
       <p>Geh zurück in die Enara App und tippe dort auf <strong>„Ich habe bestätigt“</strong>, dann geht es direkt weiter.</p>
-      <a class="knopf-gold" href="enara://">Enara öffnen</a>
+      <a class="knopf-gold" id="app-oeffnen" href="enara://">Enara öffnen</a>
       <p class="bestaetigt-hinweis">Öffnet sich die App nicht von selbst, wechsle einfach von Hand zur Enara App. Liest du das gerade am Computer, nimm dein Handy, dort wartet die App auf dich.</p>
     </div>
 
@@ -72,6 +72,17 @@
       if (window.location.hash.indexOf('error') !== -1 || window.location.search.indexOf('error') !== -1) {
         document.getElementById('ansicht-ok').hidden = true;
         document.getElementById('ansicht-fehler').hidden = false;
+      }
+
+      // Supabase hängt die frische Anmeldung hinter # an die Adresse. Der Knopf
+      // reicht sie an die App weiter, damit dort niemand Mail und Passwort ein
+      // zweites Mal eingeben muss (ab App 1.0.8; ältere Versionen nutzen sie
+      // nicht, für sie bleibt alles wie bisher). Danach verschwindet sie aus
+      // der Adresszeile und dem Verlauf.
+      var anmeldung = window.location.hash.slice(1);
+      if (anmeldung.indexOf('access_token=') !== -1 && anmeldung.indexOf('type=signup') !== -1) {
+        document.getElementById('app-oeffnen').href = 'enara://?' + anmeldung;
+        history.replaceState(null, '', window.location.pathname);
       }
     </script>
   </main>

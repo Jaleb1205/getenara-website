@@ -55,7 +55,7 @@
       <h1>Your email is confirmed.</h1>
       <p>Good to have you here. Your account is ready.</p>
       <p>Go back to the Enara app and tap <strong>“I have confirmed”</strong>, then you are on your way.</p>
-      <a class="knopf-gold" href="enara://">Open Enara</a>
+      <a class="knopf-gold" id="app-oeffnen" href="enara://">Open Enara</a>
       <p class="bestaetigt-hinweis">If the app does not open by itself, just switch to Enara by hand. Reading this on a computer? Pick up your phone, the app is waiting there.</p>
     </div>
 
@@ -72,6 +72,17 @@
       if (window.location.hash.indexOf('error') !== -1 || window.location.search.indexOf('error') !== -1) {
         document.getElementById('ansicht-ok').hidden = true;
         document.getElementById('ansicht-fehler').hidden = false;
+      }
+
+      // Supabase appends the fresh sign in after # in the address. The button
+      // hands it to the app, so nobody has to enter email and password a
+      // second time (from app 1.0.8 on; older versions do not use it, nothing
+      // changes for them). Afterwards it is removed from the address bar and
+      // the history.
+      var anmeldung = window.location.hash.slice(1);
+      if (anmeldung.indexOf('access_token=') !== -1 && anmeldung.indexOf('type=signup') !== -1) {
+        document.getElementById('app-oeffnen').href = 'enara://?' + anmeldung;
+        history.replaceState(null, '', window.location.pathname);
       }
     </script>
   </main>
