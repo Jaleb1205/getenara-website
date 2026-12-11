@@ -38,7 +38,7 @@
       <a class="zurueck-knopf" href="en/index.html" data-zurueck><span aria-hidden="true">←</span> Back</a>
       <p class="kicker">Legal</p>
       <h1>Privacy Policy</h1>
-      <p class="stand">For the Enara app and the website getenara.app · Version: 20 November 2026 · <a href="datenschutz.html">Deutsche Fassung</a></p>
+      <p class="stand">For the Enara app and the website getenara.app · Version: December 11, 2026 · <a href="datenschutz.html">Deutsche Fassung</a></p>
 
 
       <p>Enara is offered from Germany. That means the European General Data Protection Regulation (GDPR) applies to your data, wherever you live. This English version is provided for your convenience. In case of any dispute, the German version at <a href="datenschutz.html">getenara.app/datenschutz.html</a> is the legally binding one.</p>
@@ -62,7 +62,9 @@
       </ul>
 
       <h3>b) Your content (journal, rituals, profile, conversations)</h3>
-      <p>Your journal entries, ritual answers, your profile (among other things your name, date of birth for the zodiac sign, your wish, your life area) and your conversations with the companion are first stored locally on your device. With your account, they are additionally stored on our server (Supabase) so they are available on your devices. Transmission is encrypted (TLS). On the server, the data center's standard encryption and strict access rules (access only through your account) protect your data. Enara does not currently offer end to end encryption, meaning encryption where even we would be technically unable to read the content.</p>
+      <p>Your journal entries, ritual answers, your profile (among other things your name, date of birth for the zodiac sign and for "Your Year", your wish, your life area) and your conversations with the companion are first stored locally on your device. With your account, they are additionally stored on our server (Supabase) so they are available on your devices. Transmission is encrypted (TLS). On the server, the data center's standard encryption and strict access rules (access only through your account) protect your data. Enara does not currently offer end to end encryption, meaning encryption where even we would be technically unable to read the content.</p>
+      <p><strong>The Rauhnächte (German app only):</strong> In the German version of the app you can write down wishes for the twelve evenings from December 25 to January 5. They are stored on your device and, like the rest of your content, in your account at Supabase in Frankfurt, together with the order in which the wishes go, which evenings you completed and when you revealed the last wish. <strong>These wishes are not sent to any AI service</strong>, they are not analyzed, and our server functions do not read them. What you write in addition on an evening or after the reveal is an ordinary journal entry, and the setting "Let Enara read what I write" applies to it as to any other page (section 3d, for voice input section 3e). "Start over" and deleting your account remove your wishes as well.</p>
+      <p><strong>Your Year:</strong> The app calculates the number for your year on your device, from the day and month of your birthday and the year. The text that goes with it is fixed in the app and is not written by AI. If your birthday is missing from your profile, the app asks for it and stores it where it is also kept for the zodiac sign: on your device and in your account. What you write in answer to the question of the year is an ordinary journal entry, and the setting "Let Enara read what I write" applies to it as well (section 3d, for voice input section 3e).</p>
       <ul>
         <li><strong>Purpose:</strong> the core function of the app, backup and syncing of your entries.</li>
         <li><strong>Legal basis:</strong> performance of a contract, Art. 6(1)(b) GDPR.</li>
@@ -96,7 +98,7 @@
       </ul>
 
       <h3>f) Voice message from your future self (Enara Plus)</h3>
-      <p>When you ask for a voice message, it is made in two steps. First, a language model from Anthropic writes a short first person text from your wish, your life area and how firmly you believe right now (as described in section 3d). Then only that finished text goes to ElevenLabs, where it is turned into spoken audio. ElevenLabs does not receive your name, your email address or any account ID from us. The request comes from our server, not from your device, so ElevenLabs does not see your IP address either. The text never mentions you by name. Because it grows out of your wish, it can still reveal something personal, for example about your health, a relationship or money.</p>
+      <p>When you ask for a voice message, it is made in two steps. First, a language model from Anthropic writes a short first person text (as described in section 3d). For that, your first name, your wish, your life area, how firmly you believe right now, Enara's note on your starting point and your answers to the questions Enara asks you about this life beforehand go to Anthropic, along with your earlier messages so that nothing repeats. For Enara's questions, and for the message itself if you answer none and let yourself be surprised, a short excerpt of what Enara knows about you goes along as well (your profile, what you shared while getting to know her, your favorite and own affirmations, not your journal). Then only the finished text goes to ElevenLabs, where it is turned into spoken audio. The text addresses you by your first name, so ElevenLabs receives it as part of the text. ElevenLabs does not receive your email address or any account ID from us. The request comes from our server, not from your device, so ElevenLabs does not see your IP address either. Because the text grows out of your wish and your answers, it can reveal something personal, for example about your health, a relationship or money.</p>
       <p>The finished recording and its text are kept in your private area at Supabase (Frankfurt) and as a copy on your device, so you can listen offline. The storage path starts with your account ID, and the access rules only let your own account in. You can delete each message in the app. "Start over" and deleting your account remove all of them.</p>
       <ul>
         <li><strong>Purpose:</strong> a personal voice message that you request yourself.</li>
@@ -195,7 +197,7 @@
       </ul>
 
       <h3>r) Your year of birth</h3>
-      <p>During setup we ask for your year of birth, because Enara is intended for people aged 16 and over (see section 8). Nothing is filled in for you, and we do not ask for an exact date. We store the year on your device and in your account. If you are younger than 16, setup ends at this point. We then do not store your year, only a marker on the device that keeps setup locked there.</p>
+      <p>During setup we ask for your year of birth, because Enara is intended for people aged 16 and over (see section 8). Nothing is filled in for you, and we do not ask for an exact date at this point. You only give your birthday if you want to use the moon ritual, your zodiac sign or "Your Year" (section 3b). We store the year on your device and in your account. If you are younger than 16, setup ends at this point. We then do not store your year, only a marker on the device that keeps setup locked there.</p>
       <ul>
         <li><strong>Purpose:</strong> making sure Enara is only used by the people it is intended for.</li>
         <li><strong>Legal basis:</strong> Art. 6(1)(f) GDPR, our legitimate interest in protecting younger people and in meeting the requirements of Art. 8 GDPR.</li>
@@ -218,8 +220,18 @@
         <li><strong>Storage period:</strong> twelve months, then deleted automatically. Sooner if you choose "Start over" or delete your account.</li>
       </ul>
 
-      <h2>4. No advertising, no tracking</h2>
-      <p>Enara uses no advertising networks and no tracking. That holds for the app and for the website. The only counting is the counter on the download page (section 3q): it stores only totals by link and device type and never recognises you. We only send news by email if you have explicitly consented (section 3l).</p>
+      <h3>v) How you found Enara (optional)</h3>
+      <p>During setup the app asks once how you found Enara, for example through Instagram, TikTok or friends. Answering is optional and you can skip the question. If you answer, we store your choice together with your account at Supabase in Frankfurt. We analyze it together with the status of your subscription to see which paths bring people to Enara. We only look at totals, such as "12 new accounts via Instagram this week". We do not pass your answer on to advertising networks, to our subscription provider or to any other third party.</p>
+      <ul>
+        <li><strong>Legal basis:</strong> your consent, which you give by choosing an answer (Art. 6(1)(a) GDPR and, where information is stored on your device in the process, Section 25(1) TDDDG). You can withdraw it at any time by deleting the answer under Settings, Privacy. This does not affect the lawfulness of processing before the withdrawal.</li>
+        <li><strong>Storage period:</strong> until you delete the answer or your account. After you delete the answer, your account only keeps a note that you withdrew it, so that it does not reappear on your other devices.</li>
+      </ul>
+
+      <h2>4. No advertising, no sharing</h2>
+      <p>Enara uses no advertising networks and no services from other companies that follow what you do. We do not follow you across other apps or websites, we give nobody data for that purpose, and we do not sell your data. That holds for the app and for the website. The service providers in section 5 work only on our behalf and only for the tasks named there.</p>
+      <p>For statistics we count only this: on the download page (section 3q) we count visits as totals by link and device type, without recognizing you. Your optional answer about how you found Enara (section 3v) is only looked at in totals. And from the data that arises anyway for your account and your subscription we form totals, for example how many accounts were created on a day or in a week and how many of them have a subscription. The legal basis for these totals is Art. 6(1)(f) GDPR: our interest in seeing whether setup and the purchase screen are easy to understand. You can object at any time, a short message to the address in section 1 is enough.</p>
+      <p>We count individual steps in the app only if you have explicitly said yes beforehand. Without your yes we count no steps.</p>
+      <p>We only send news by email if you have explicitly consented (section 3l).</p>
 
       <h2>5. Service providers we use (processors)</h2>
       <p>We use carefully selected service providers. With Supabase, a data processing agreement (Art. 28 GDPR) is in place as part of the terms of service, since 1 August 2026. For the other providers, data processing is governed by their respective data processing addendum; where it forms part of the terms of service, that is stated with the provider below.</p>
